@@ -1,6 +1,6 @@
 # Model Files
 
-Put your 3D model files here (e.g. `.glb`, `.gltf`, `.obj`, CityJSON, `.blend`). Describe each file, and link to it if it is too large for GitHub.
+This README file contains 3D model files here (e.g. `.glb`, `.gltf`, `.obj`, CityJSON, `.blend`). It describes each file, and a link to it if it is too large for GitHub.
 
 | File or link | Format | LOD | Software needed to open it |
 | --- | --- | --- | --- |

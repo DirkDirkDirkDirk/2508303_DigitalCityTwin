@@ -1,6 +1,6 @@
 # Data Sources
 
-List every dataset you used, including data stored in this repository. Keep original files in `raw/` and anything you changed in `processed/`. If a dataset is too large or cannot be shared, link to it here instead.
+This README File Lists every dataset used, including data stored in this repository. Original files are in `raw/` and changed files in `processed/`. If a dataset is too large or cannot be shared, a link to it will be here instead.
 
 | Dataset | Description | Provider | Open source or proprietary | License | Link or location | Date accessed |
 | --- | --- | --- | --- | --- | --- | --- |

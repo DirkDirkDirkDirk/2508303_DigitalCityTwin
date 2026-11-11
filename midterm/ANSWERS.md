@@ -1,6 +1,7 @@
 # Midterm Assignment – Answer Sheet
 
-**Student name:** _your name_
+**Student name:** Dirk van de Ruit
+**Student number:** 2508303
 **Date:** _submission date_
 
 ## Preparation: existing Digital Twins

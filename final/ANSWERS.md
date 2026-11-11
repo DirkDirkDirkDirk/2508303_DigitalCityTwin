@@ -1,6 +1,7 @@
 # Final Assignment – Answer Sheet
 
-**Student name:** _your name_
+**Student name:** Dirk van de Ruit
+**Student number:** s2508303
 **Date:** _submission date_
 
 **Objective:** Create a 3D model or 3D Digital Twin of your choice, including buildings at LOD1 or higher and the surrounding environment, for a concrete area of interest (AOI).
