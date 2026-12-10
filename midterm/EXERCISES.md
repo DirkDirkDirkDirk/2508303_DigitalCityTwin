@@ -81,7 +81,7 @@ I mostly struggled with how time-consuming it was to change every part of the bu
 - **How useful is it for your own digital twin? Will you use it in your final?**
 I don't think I will be using any of this. My digital twin will not use any modeling, as this is neither my interest nor my strength. Although I do realize that I am doing these exercises instead of track B, but I realized that a bit late. 
 
-### Exercise A4: _name of the exercise_
+### Exercise A4: OSM To 3D Model
 
 **Result**
 
