@@ -84,36 +84,41 @@ I don't think I will be using any of this. My digital twin will not use any mode
 ### Exercise A4: OSM To 3D Model
 
 **Result**
+The results can be found below. They contain the Blender fbx exported model and the QGIS model with screenshots below. In the first part I made the QGIS model from RoadNetwork within a project boundary set up in QGIS. I saved all shapefiles and in Blender have turned it into a FBX export. 
 
-![Exercise A4 result](figures/track-a/a4_result.png)
-
-_Optional: link to an output file or online result._
+[![Exercise A4 - Blender model](figures/track-a/Exercise4/Exercise4%20Blender%20model.png)](figures/track-a/Exercise4/Exercise4%20Blender%20model.png)
+[![Exercise A4 - QGIS model](figures/track-a/Exercise4/Exercise4%20QGIS%20Model.png)](figures/track-a/Exercise4/Exercise4%20QGIS%20Model.png)
+- [Download the QGIS project](figures/track-a/Exercise4/CAMPUS%20ROAD%20NETWORK.qgz)
+- [Download the FBX model](figures/track-a/Exercise4/CampusRoadNetwork.fbx)
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+Most of the time I spent on this exercise was in QGIS. Of course there was already some work in QGIS from an earlier exercise, so it was not completely new. Most of the work followed the same pattern: selecting a certain set of features, creating a buffer, and then setting the Buffered variable to 1 to make sure that parts are not buffered more than once. In Blender I performed some minor changes, extruding, smart UV project and recalculating outside before exporting a FBX file. 
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+In the QGIS program there were a few steps that you had to take each time to create a new buffer layer, where it was quite easy to make a mistake. For example, when creating the buffer you need to select "only features selected". Most of the times this went fine, but when you do several actions it can easily go wrong once or twice. Something similar was the case with setting buffered to 1, which is easy to forget and not very easy to check in my opinion. I solved it by checking everything at the end by viewing the layers. 
+I also didn't realize that the shapefile layers were temporary and not permanent, so I had saved the QGIS file but not the shapefile layers. Unfortunately I found that this was not reversible, so I solved it by recreating the layers, and making sure that I did 
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+I am not sure, creating the boundary was definitely interesting, and something close to that could be useful for my final. 
 
-### Exercise A5: _name of the exercise_
+### Exercise A5: Using Twinmotion to visualise data
 
 **Result**
+The results can be found below, consisting of a screenshot in the TwinMotion program, the TwinMotion project itself, and the video that I have made. 
 
-![Exercise A5 result](figures/track-a/a5_result.png)
-
-_Optional: link to an output file or online result._
+[![Exercise A5 - Twinmotion screenshot](figures/track-a/Exercise5/Exercise5%20Twinmotion%20screenshot.png)](figures/track-a/Exercise5/Exercise5%20Twinmotion%20screenshot.png)
+[Exercise A5 - Twinmotion project](figures/track-a/Exercise5/NewCampusBuilding.tm)
+[Exercise A5 - Twinmotion video](figures/track-a/Exercise5/Video1.mp4)
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  The data from previous exercises was combined to create one map of the campus with roads, buildings, and the newly created building. Lastly it was concluded by making a video within the software. 
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+ The most difficult thing is that the tutorial explanations were done in a completely different version of Twinmotion, therefore making it very hard to find things that were otherwise in a completely different spot. I mostly solved this by asking AI, but still found it very hard at times to know what I had to do. I struggled a lot with getting the road network on top of the terrain, because I simply could not where certain bodies of water were. Because of this I tried to put it in a similar spot as the tutorial, but on the video you can see that it unfortunately does not match.
+
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+After these exercises I know that I will not be using these tools, so this one is probably not something I will use. However, it will be nice to have a demo for my final digital twin, so having some experience there is useful. However, it also is not something I can see myself using for the rest of my studies or thesis, so it is not something that I will focus on. Instead, I will be looking into programming most things as opposed to designing manually, which is neither something I really like doing or am good at. 
 
 ---
 
