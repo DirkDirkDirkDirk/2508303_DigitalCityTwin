@@ -107,7 +107,7 @@ I am not sure, creating the boundary was definitely interesting, and something c
 The results can be found below, consisting of a screenshot in the TwinMotion program, the TwinMotion project itself, and the video that I have made. 
 
 [![Exercise A5 - Twinmotion screenshot](figures/track-a/Exercise5/Exercise5%20Twinmotion%20screenshot.png)](figures/track-a/Exercise5/Exercise5%20Twinmotion%20screenshot.png)
-[Exercise A5 - Twinmotion project](figures/track-a/Exercise5/NewCampusBuilding.tm)
+Link to the TwinMotion file: https://drive.google.com/file/d/1zoJ0AAS5k4RU-2-QQImIg66KFPbuCXZg/view?usp=sharing
 [Exercise A5 - Twinmotion video](figures/track-a/Exercise5/Video1.mp4)
 
 **Reflection**

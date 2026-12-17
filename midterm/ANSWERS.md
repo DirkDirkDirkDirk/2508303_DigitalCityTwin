@@ -2,7 +2,7 @@
 
 **Student name:** Dirk van de Ruit
 **Student number:** 2508303
-**Date:** _submission date_
+**Date:** 14-12-2026
 
 ## Preparation: existing Digital Twins
 
